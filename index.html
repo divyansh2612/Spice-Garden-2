@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spice Garden Restaurant</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>Spice Garden</h1>
+<p>Delicious Multi-Cuisine Experience</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#reservation">Reservation</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>Welcome to Spice Garden</h2>
+<p>Experience flavors from around the world</p>
+</section>
+
+<section id="menu">
+<h2>Our Menu</h2>
+
+<div class="menu">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1728910107534-e04e261768ae?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+<h3>Butter Chicken</h3>
+<p>₹350</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=781&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+<h3>Margherita Pizza</h3>
+<p>₹299</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1617622141573-2e00d8818f3f?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+<h3>Hakka Noodles</h3>
+<p>₹220</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1734988353291-9ac67fa5997b?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+<h3>Burger Combo</h3>
+<p>₹180</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1666001120694-3ebe8fd207be?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+<h3>Paneer Tikka</h3>
+<p>₹250</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1621792907789-666f0e69ea03?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+<h3>Chocolate Dessert</h3>
+<p>₹150</p>
+</div>
+
+</div>
+</section>
+
+<section id="reservation">
+<h2>Reserve a Table</h2>
+
+<form onsubmit="return submitForm()">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Email" required>
+<input type="date" required>
+<input type="time" required>
+
+<select required>
+<option value="">Number of Guests</option>
+<option>1-2</option>
+<option>3-5</option>
+<option>6-10</option>
+</select>
+
+<textarea placeholder="Special Request"></textarea>
+
+<button type="submit">Book Now</button>
+</form>
+
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Email: contact@spicegarden.com</p>
+<p>Phone: +91 98765 43210</p>
+<p>Location: Ghaziabad, India</p>
+</section>
+
+<footer>
+<p>©️ 2026 Spice Garden Restaurant</p>
+</footer>
+
+<script>
+function submitForm() {
+    alert("Reservation Submitted Successfully!");
+    return false;
+}
+</script>
+
+</body>
+</html>
